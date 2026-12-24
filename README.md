@@ -7,7 +7,8 @@
 </div>
 
 _________
-   ![Alt text](assets/demo.gif)
+   ![Alt text](assets/demo.gif)<img width="220" height="182" alt="image" src="https://github.com/user-attachments/assets/a4c4eec2-12a0-4635-af44-d6aa9cfad437" />
+
 
 
    
