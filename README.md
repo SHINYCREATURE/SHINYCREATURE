@@ -7,9 +7,6 @@
 </div>
 
 _________
-  <img width="540" height="34" alt="05" src="
-/>  https://media.tenor.com/MGy_WIHEC2MAAAAM/um-jammer-lammy-lammy.gif
-
-
+  
    
 
