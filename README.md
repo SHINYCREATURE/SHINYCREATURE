@@ -1,4 +1,5 @@
 <p align="center"><strong>  "Leave it to Lammy"  
+
  [ATA](https://shinycreature.atabook.org/) 
 ㅤㅤ
  <p align="center"> <img <img width="230" height="200" alt="image" src="https://github.com/user-attachments/assets/5ba502f7-6551-4f2d-bb25-19b631bfff16" />
@@ -17,4 +18,3 @@ _________
 _________
 <p align="center"> <img width="328" height="320" alt="rammy-um-jammer-lammy" src="https://github.com/user-attachments/assets/09376106-b67a-495b-a1ee-6a7568546947" />
 <p align="center"><strong> INT/DNI 
-[Click here to visit my page](https://github.com)
