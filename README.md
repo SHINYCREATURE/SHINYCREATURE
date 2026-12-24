@@ -7,6 +7,6 @@
 </div>
 
 _________
-  <p align="center">  ![](https://media.tenor.com/MGy_WIHEC2MAAAAM/um-jammer-lammy-lammy.gif)
+
 
 
