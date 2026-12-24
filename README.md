@@ -2,7 +2,7 @@
 
  <div align="center">
  
-  [ATA](https://shinycreature.atabook.org/) 
+  [ATA](https://shinycreature.atabook.org/) book
 ㅤㅤ
  <p align="center"> <img <img width="230" height="200" alt="image" src="https://github.com/user-attachments/assets/5ba502f7-6551-4f2d-bb25-19b631bfff16" />
 <p align="center"> About me 
