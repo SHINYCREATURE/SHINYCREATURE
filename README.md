@@ -13,4 +13,4 @@ _________
 </div>
 
 _________
-<p align="center"> <img width="328" height="320" alt="image" src="https://github.com/user-attachments/assets/8744c517-fd3b-4fcb-a095-87e1d6bd9d11" />
+<p align="center"> <img width="200" height="200" alt="image" src="https://github.com/user-attachments/assets/8744c517-fd3b-4fcb-a095-87e1d6bd9d11" />
