@@ -8,4 +8,8 @@
 
 _________
 <p align="center"> <img width="220" height="182" alt="um-jammer-lammy-lammy" src="https://github.com/user-attachments/assets/f0d9bd52-f644-4c21-b282-4d50a5c8bae0" />
- <p align="center"> 
+ <p align="center"> My Social anxiety and Social awkwardness
+   <p align="center"> I have a little trouble communicating with others which im trying to better myself at i just require patience if you do int with me.
+</div>
+
+_________
