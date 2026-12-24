@@ -1,2 +1,3 @@
-<p align="center"> <img 
-![Profile view counter on GitHub](https://komarev.com/ghpvc/?username=SHINYCREATURE)
+ <p align="center"><strong> "I am at your disposal ."
+ </p> 
+   $\color{#cec071}{\textsf{text}}$
