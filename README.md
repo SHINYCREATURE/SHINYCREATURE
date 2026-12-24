@@ -4,7 +4,9 @@
  <p align="center">CREATURE / MEWU </p>
  <p align="center">Bigender   ୨ৎ  Socially Awkward/Anxiety 𐙚  Prefer texting </p>
   <p align="center"> Im usually in a good mood mostly, i kinda sit around waiting for something to happen, i play games on Playstation or Nintendo switch but my PC SUCKS only using to play PT or Youtube 
+</div>
 
+_________
    
 
    
