@@ -19,5 +19,8 @@ _________
 
 _________
 <p align="center"> <img width="328" height="320" alt="rammy-um-jammer-lammy" src="https://github.com/user-attachments/assets/09376106-b67a-495b-a1ee-6a7568546947" />
-<p align="center"><strong> INT/DNI 
- <p align="center"> I have MANY MANY things i like more of the main things i like is OMORI, Parappa,
+<p align="center"><strong> INT
+ <p align="center"> I have MANY MANY things i like more of the main things i like is OMORI, Parappa, Deltarune, BFDI/II, Little Nightmare/ Reanimal/ Regretevator, Gta, fnf, HB, ZZZ, Genshin Impact, Silver Palace and MANY MANY more just try asking and i MIGHT know
+  _________
+ <p align="center"> This is only for Ponytown and Ponytown only
+  I hoping i can be your friend and have a really good day :D
