@@ -1,4 +1,7 @@
-<p align="center"><strong> "Leave it to Lammy"  [𝐚𝐭𝐚] (https://shinycreature.atabook.org/)
+<p align="center"><strong> "Leave it to Lammy"  $\color{#87434A}{𝘾+𝙃}$ $\color{#87434A}{𝐟𝐫𝐞𝐞𝐥𝐲 -}$ $\color{#87434A}{𝐍𝐨𝐫𝐦𝐚𝐥𝐥𝐲}$ $\color{#87434A}{𝐨𝐟𝐟𝐭𝐚𝐛,}$ $\color{#87434A}{𝙒2𝙄}$
+
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ $\color{#87434A}{𝐇𝐞𝐚𝐯𝐲}$ $\color{#87434A}{𝙞𝙣𝙩.ᐟ}$
+[𝐚𝐭𝐚] (https://shinycreature.atabook.org/)
  <p align="center"> <img <img width="230" height="200" alt="image" src="https://github.com/user-attachments/assets/5ba502f7-6551-4f2d-bb25-19b631bfff16" />
 <p align="center"> About me 
  <p align="center">CREATURE / MEWU </p>
