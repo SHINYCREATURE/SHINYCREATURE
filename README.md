@@ -7,6 +7,6 @@
 </div>
 
 _________
-<p align="center"> um-jammer-lammy-lammy.gif
+<p align="center"> 
 
 
